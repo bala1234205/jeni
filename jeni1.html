@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revival Women’s Fellowship</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Roboto', sans-serif;
+  line-height:1.6;
+  color:#333;
+}
+
+/* Navigation */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,0.7);
+  backdrop-filter:blur(10px);
+  display:flex;
+  justify-content:center;
+  padding:15px 0;
+  z-index:1000;
+}
+
+nav a{
+  color:#fff;
+  margin:0 15px;
+  font-weight:700;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#f9c74f;
+}
+
+/* Hero Section */
+.hero{
+  height:100vh;
+  background:url('white flag.png') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  color:#fff;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+  position:relative;
+  max-width:900px;
+  padding:20px;
+}
+
+.hero-content h1{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  font-size:22px;
+}
+
+/* Sections */
+section{
+  padding:80px 20px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:30px;
+  font-family:'Playfair Display', serif;
+  font-size:2.5rem;
+}
+
+/* About */
+#about{
+  background:#f5f5f5;
+}
+
+.about-container{
+  display:flex;
+  align-items:center;
+  gap:40px;
+  flex-wrap:wrap;
+  max-width:1200px;
+  margin:auto;
+}
+
+.about-container img{
+  width:100%;
+  height:500px;
+  object-fit:cover;
+}
+
+.about-text{
+  flex:1;
+}
+
+.about-text p{
+  font-size:18px;
+  line-height:1.7;
+}
+
+/* Meditation */
+#meditation{
+  background:#000;
+  color:#fff;
+  text-align:center;
+}
+
+.meditation-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.meditation-grid img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.meditation-grid img:hover{
+  transform:scale(1.05);
+}
+
+/* Prayer */
+#prayerrequest{
+  background:#fff;
+  text-align:center;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 25px;
+  background:#f9c74f;
+  color:#000;
+  border-radius:30px;
+  font-weight:bold;
+  margin-top:15px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#000;
+  color:#fff;
+}
+
+/* Posts */
+#post{
+  background:#000;
+  color:#fff;
+  text-align:center;
+}
+
+.post-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.post-grid img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.post-grid img:hover{
+  transform:scale(1.05);
+}
+
+/* PDF Notes */
+#pdfnotes{
+  background:#fff;
+  text-align:center;
+}
+
+/* Announcements */
+#announcements{
+  background:#000;
+  color:#fff;
+  text-align:center;
+}
+
+/* Contact */
+#contact{
+  background:#f1f8e9;
+  text-align:center;
+}
+
+#contact a{
+  display:inline-block;
+  margin:10px;
+  font-size:18px;
+  color:#2e7d32;
+}
+
+#contact a:hover{
+  color:#000;
+}
+
+/* Footer */
+footer{
+  background:#333;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .hero-content h1{
+    font-size:35px;
+  }
+  nav{
+    flex-direction:column;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+  <a href="#about">About</a>
+  <a href="#meditation">Meditation</a>
+  <a href="#prayerrequest">Prayer Request</a>
+  <a href="#post">Posts</a>
+  <a href="#pdfnotes">PDF Notes</a>
+  <a href="#announcements">Announcements</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>Revival Women’s Fellowship</h1>
+    <p>
+      A world where women are spiritually empowered, purpose-driven,
+      and united in faith, radiating God’s love and transforming communities.
+    </p>
+  </div>
+</header>
+
+<!-- About -->
+<section id="about">
+  <h2>About Us</h2>
+  <div class="about-container">
+    <img src="Princy leo.jpeg" alt="About Image">
+    <div class="about-text">
+      <p>
+        For over four years, Sis. Princy Leo Rakesh has been hosting online prayer meetings specially for women,
+        following the vision God placed in her heart. Through each Zoom prayer session,
+        many women from around the world have been revived, healed and blessed.
+      </p>
+      <p><strong>
+        "Revelation makes things easier and effective! Be a woman of revelation & power in your family."
+      </strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- Meditation -->
+<section id="meditation">
+  <h2>Meditation</h2>
+  <p>Here is this week meditation. Meditate and see the manifestation of God in your life.</p>
+  <div class="meditation-grid">
+    <img src="med 1.jpeg">
+    <img src="MED 2.jpeg">
+    <img src="MED 3.jpeg">
+  </div>
+</section>
+
+<!-- Prayer -->
+<section id="prayerrequest">
+  <h2>Prayer Request</h2>
+  <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="btn">
+    Send Prayer Request
+  </a>
+</section>
+
+<!-- Posts -->
+<section id="post">
+  <h2>Posts</h2>
+  <div class="post-grid">
+    <img src="Post1.jpeg">
+    <img src="Post2.png">
+    <img src="Post 3.png">
+  </div>
+</section>
+
+<!-- PDF -->
+<section id="pdfnotes">
+  <h2>PDF Notes</h2>
+  <a href="christian-book.pdf" target="_blank" class="btn">
+    Download Christian Book
+  </a>
+</section>
+
+<!-- Announcements -->
+<section id="announcements">
+  <h2>Announcements</h2>
+  <p>RWF Zoom Meetings - Every Wednesday at 8.30 PM (IST)</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <a href="https://www.instagram.com/princy.leo" target="_blank">Instagram</a>
+  <a href="https://youtube.com/@princyleorakeshofficial" target="_blank">YouTube</a>
+  <a href="https://whatsapp.com/channel/0029VaHholbId7nRGAwI6d3H" target="_blank">WhatsApp</a>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 Revival Women’s Fellowship. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
